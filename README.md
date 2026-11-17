@@ -75,17 +75,6 @@
 
 ---
 
-### 📊 GitHub Activity
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kamzZ110&theme=tokyonight&hide_border=true" alt="Streak Stats" />
-  <br /><br />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=kamzZ110&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kamzZ110&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
-
----
-
 ### 📬 Connect With Me
 
 <div align="center">

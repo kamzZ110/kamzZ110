@@ -1,11 +1,22 @@
 <div align="center">
-  <!-- Banner Header SVG -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,20&height=200&section=header&text=Ahmad%20Fikram%20Salman&fontSize=42&fontAlignY=38&animation=fadeIn" width="100%" alt="Header SVG" />
+  <!-- GIF Banner Animasi -->
+  <img src="./assets/3.gif" width="100%" alt="Header Banner" />
 
-  <!-- Animasi Teks Mengetik (Dynamic Typing SVG) -->
+  <br /><br />
+
+  <h1>Hi there, I'm Ahmad Fikram Salman 👋</h1>
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Information+System+Student+at+UMN;Machine+Learning;Big+Data+Analytics+%26+AI+Antusias;Bisnis+Intelligence | Visualization" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Information+System+Student+at+UMN;Machine+Learning;Big+Data+Analytics+%26+AI+enthusiast;Business+Intelligence+%7C+Visualization" alt="Typing SVG" />
   </a>
+
+  <p align="center">
+    <a href="https://www.linkedin.com/in/ahmad-fikram-salman-7a8a18324" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="https://www.instagram.com/ahmdkam._" target="_blank">
+      <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
+    </a>
+  </p>
 </div>
 
 ---
@@ -56,7 +67,8 @@
 
 | Project | Kategori | Ringkasan | Link |
 | :--- | :--- | :--- | :--- |
-| **Obesity Classification** | ML / AI | Klasifikasi tingkat obesitas berbasis model machine learning dan data kesehatan. | [Herjuna3008/Obesity-Classification](https://github.com/Herjuna3008/Obesity-Classification) |
+| **Obesity Classification** | ML / AI | Klasifikasi tingkat obesitas berbasis model machine learning dan data kesehatan. | [GitHub](https://github.com/Herjuna3008/Obesity-Classification) • [Live App](https://obesity-classification-yp42tfpuzzbpf352cidgaa.streamlit.app) |
+| **Perdagangan Komoditas Global (2010–2016)** | BI / Visualization | Analisis dan visualisasi interaktif tren perdagangan komoditas global menggunakan Tableau. | [Tableau Public](https://public.tableau.com:9443/views/AnalisisdanVisualisasiPerdaganganKomoditasGlobal20102016/STORYFIX?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link) |
 | **Cocycle** | App / System | Platform kolaboratif terintegrasi. | [kamzZ110/Cocycle](https://github.com/kamzZ110/Cocycle) |
 | **Web Mentalux** | Web Development | Aplikasi web interaktif untuk layanan kesehatan mental. | [Szyken/web-Mentalux](https://github.com/Szyken/web-Mentalux) |
 | **Visual Programming** | Software Dev | Implementasi sistem pemrograman visual berbasis tim. | [Szyken/Visual-Programming](https://github.com/Szyken/Visual-Programming) |

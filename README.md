@@ -6,7 +6,7 @@
 
   <h1>Hi there, I'm Ahmad Fikram Salman 👋</h1>
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Information+Systems+Student+at+UMN+(Big+Data+Analytics);Data+Engineering+%7C+ETL+%26+Data+Warehousing;Business+Intelligence+%7C+Power+BI+%26+Tableau;Machine+Learning+%26+Data+Analytics+Enthusiast" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Information+Systems+Student+at+UMN+(Big+Data+Analytics);Data+Engineering+%7C+ETL+%26+Data+Warehousing;Business+Intelligence+%7C+Power+BI+%26+Tableau;Machine+Learning+%26+Computer+Vision+Enthusiast" alt="Typing SVG" />
   </a>
 
   <p align="center">
@@ -26,10 +26,10 @@
 
 ### 📌 About Me
 
-- 🎓 **Information Systems** undergraduate specializing in **Big Data Analytics** at **Universitas Multimedia Nusantara (UMN)**.
+- 🎓 Fifth-semester **Information Systems** undergraduate specializing in **Big Data Analytics** at **Universitas Multimedia Nusantara (UMN)**.
 - 🏗️ Experienced in building **Data Warehouses**, **ETL pipelines**, normalized relational databases, and interactive **Business Intelligence** dashboards.
-- 🤖 Hands-on with **Machine Learning** and practical **AI** integration—turning raw datasets into deployed web applications and actionable insights.
-- 🚀 Currently open for **Data Analyst**, **Business Intelligence Analyst**, and **Data Engineer** internship opportunities.
+- 🤖 Hands-on with **Machine Learning**, **Computer Vision**, and practical **AI** integration—turning raw datasets into deployed web applications and actionable insights.
+- 🚀 Currently open for **Data Analyst**, **Business Intelligence Analyst**, **Data Engineer**, and related internship opportunities.
 
 ---
 
@@ -69,6 +69,7 @@
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
   <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" alt="Scikit-Learn" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
   <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" alt="Keras" />
   <img src="https://img.shields.io/badge/XGBoost-189FDD?style=flat-square&logo=xgboost&logoColor=white" alt="XGBoost" />
@@ -88,7 +89,7 @@
 
 ---
 
-### 🌟 Featured Data, BI & Machine Learning Projects
+### 🌟 Featured Data, BI & AI Projects
 
 <table>
   <tr>
@@ -114,7 +115,17 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>3. Obesity Level Classification &amp; Gemini AI Web App</h4>
+      <h4>3. Motorcycle Helmet Detection (YOLO26 &amp; RT-DETR)</h4>
+      <p><b>Deep Learning &amp; Real-Time Computer Vision</b><br/>
+      <code>Python</code> <code>PyTorch</code> <code>RT-DETR-L</code> <code>YOLO26m</code> <code>OpenCV</code> <code>Streamlit</code></p>
+      <ul>
+        <li>Benchmarked NMS-free object detectors (<b>RT-DETR-L</b> achieving <b>86.23% mAP50</b> &amp; <b>88.94% Precision</b>, and <b>YOLO26m</b>) against YOLOv11m, YOLOv8m, and Faster R-CNN on 400 annotated rider photos.</li>
+        <li>Deployed an interactive Streamlit web app supporting live webcam detection and photo uploads with real-time bounding boxes and compliance summaries.</li>
+      </ul>
+      <p>🔗 <a href="https://github.com/kamzZ110/DeepLearning-Helmet_Detection" target="_blank"><b>GitHub Repo</b></a> &nbsp;•&nbsp; <a href="https://deeplearning-helmetdetection-anzn2wfpp8bknso4kteakp.streamlit.app/" target="_blank"><b>Live Streamlit Demo</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>4. Obesity Level Classification &amp; Gemini AI Web App</h4>
       <p><b>Machine Learning &amp; AI App</b><br/>
       <code>Python</code> <code>Scikit-Learn</code> <code>KNN</code> <code>SVM</code> <code>Streamlit</code> <code>Gemini AI</code></p>
       <ul>
@@ -123,24 +134,15 @@
       </ul>
       <p>🔗 <a href="https://github.com/Herjuna3008/Obesity-Classification" target="_blank"><b>GitHub Repo</b></a> &nbsp;•&nbsp; <a href="https://obesity-classification-yp42tfpuzzbpf352cidgaa.streamlit.app" target="_blank"><b>Live Streamlit App</b></a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
-      <h4>4. Nike Sales &amp; Customer Sentiment Analytics</h4>
+      <h4>5. Nike Sales &amp; Customer Sentiment Analytics</h4>
       <p><b>Visual Analytics &amp; Business Impact</b><br/>
       <code>SAS Visual Analytics</code> <code>Sentiment Analysis</code> <code>Path &amp; Network</code></p>
       <ul>
         <li>Analyzed retail sales transactions alongside customer review data to uncover top-performing products, priority regional markets, and recurring service bottlenecks.</li>
         <li>Built interactive SAS Viya dashboards combining KPI monitoring, sentiment categorization, revenue-weighted path analysis, network mapping, and a sales uplift simulation.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>5. COVID-19 Chest X-Ray Classification &amp; Detection App</h4>
-      <p><b>Deep Learning &amp; Computer Vision</b><br/>
-      <code>Python</code> <code>TensorFlow/Keras</code> <code>XGBoost</code> <code>OpenCV</code> <code>Streamlit</code></p>
-      <ul>
-        <li>Curated and balanced thousands of chest X-ray images using OpenCV preprocessing and undersampling to resolve class imbalance before stratified evaluation.</li>
-        <li>Benchmarked XGBoost against a CNN model achieving <b>96.33% test accuracy</b>, and deployed the trained CNN into a real-time Streamlit detection interface.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
@@ -154,12 +156,14 @@
     </td>
   </tr>
 </table>
+
 ---
 
-### 💻 Web, Database & Team Projects
+### 💻 Web, ML, Database & Team Projects
 
 | Project | Category | Description | Link |
 | :--- | :--- | :--- | :--- |
+| **COVID-19 Chest X-Ray Classification** | Deep Learning | Balanced thousands of radiography images and benchmarked XGBoost vs. CNN (**96.33% test accuracy**) with a Streamlit detection interface. | — |
 | **Momentos Clip** | Web & UI/UX | End-to-end interactive web photobooth built with React, TypeScript, and Figma design systems supporting capture, editing, and live preview. | — |
 | **CRT APP Database System** | Database Design | Normalized 3NF MySQL InnoDB relational schema (`9` tables) with UML use case and activity diagrams for an adventure motorcycle e-commerce app. | — |
 | **Web Mentalux** | Web & UX Research | Interactive mental health consultation web platform validated through mixed-methods usability testing with `106` respondents (`p < 0.05`). | [Szyken/web-Mentalux](https://github.com/Szyken/web-Mentalux) |

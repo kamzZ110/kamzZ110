@@ -90,38 +90,70 @@
 
 ### 🌟 Featured Data, BI & Machine Learning Projects
 
-#### 1. University Research Data Warehouse & Power BI Analytics
-> **Data Warehousing & BI** • `Power BI` `Power Query (M)` `Star/Snowflake Schema` `RLS` `DQ Monitoring`
-- Consolidated university lecturer rosters and Scopus publication exports (`2020–2025`) into a structured Star/Snowflake schema with custom Power Query M cleansing, deduplication, surrogate keys, and late-arriving dimension handling.
-- Built an **11-page interactive Power BI report** featuring quartile performance, drill-down program trends, cross-program collaboration matrices, faculty Row-Level Security (RLS), and a Data Quality Monitor.
-
-#### 2. Global Commodity Trade Visualization (2010–2016)
-> **Business Intelligence & Data Storytelling** • `Tableau` `UN Comtrade Data` `Calculated Fields` `EDA`  
-> 🔗 [View Interactive Tableau Story](https://public.tableau.com:9443/views/AnalisisdanVisualisasiPerdaganganKomoditasGlobal20102016/STORYFIX?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
-- Analyzed multi-year global import and export flows across countries and commodity categories using UN Comtrade datasets structured into a Tableau Hyper extract.
-- Designed interactive dashboards and a narrative Tableau Story with dynamic filters to surface global trade trends, leading trading regions, and cross-country comparisons.
-
-#### 3. Obesity Level Classification & Gemini AI Risk Web App
-> **Machine Learning & AI App** • `Python` `Scikit-Learn` `KNN` `SVM` `Streamlit` `Gemini AI API`  
-> 🔗 [GitHub Repository](https://github.com/Herjuna3008/Obesity-Classification) • [Live Streamlit App](https://obesity-classification-yp42tfpuzzbpf352cidgaa.streamlit.app)
-- Developed and validated multi-class classification models on lifestyle and physical attributes using tuned KNN and SVM, achieving up to **98.37% test accuracy** with SVM.
-- Deployed the KNN model into an interactive Streamlit web application displaying class probability breakdowns alongside automated health risk summaries powered by Gemini AI.
-
-#### 4. Nike Sales & Customer Sentiment Analytics
-> **Visual Analytics & Business Impact** • `SAS Visual Analytics` `Sentiment Analysis` `Path & Network Analysis`
-- Analyzed retail sales transactions alongside customer review data to uncover top-performing products, priority regional markets, and recurring service bottlenecks.
-- Built interactive SAS Viya dashboards combining KPI monitoring, sentiment categorization, revenue-weighted path analysis, network mapping, and a sales uplift simulation.
-
-#### 5. COVID-19 Chest X-Ray Classification & Detection App
-> **Deep Learning & Computer Vision** • `Python` `TensorFlow/Keras (CNN)` `XGBoost` `OpenCV` `Streamlit`
-- Curated and balanced thousands of chest X-ray images using OpenCV preprocessing and undersampling to address class imbalance before stratified train-test evaluation.
-- Benchmarked XGBoost against a Convolutional Neural Network (CNN) achieving **96.33% test accuracy**, and deployed the trained CNN model into a real-time Streamlit detection interface.
-
-#### 6. Toyota Fuel Efficiency Prediction (Cloud ML Pipeline)
-> **Cloud Big Data Analytics** • `Google BigQuery` `BigQuery ML` `SQL` `Looker Studio`
-- Ingested and validated **6,738** used Toyota vehicle records with zero missing values in Google BigQuery, training an in-database Linear Regression model via BigQuery ML.
-- Interpreted technical feature impacts (engine size and production year) and built a Looker Studio dashboard comparing actual versus predicted MPG across efficiency tiers.
-
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>1. University Research Data Warehouse &amp; Power BI Analytics</h4>
+      <p><b>Data Warehousing &amp; BI</b><br/>
+      <code>Power BI</code> <code>Power Query (M)</code> <code>Star Schema</code> <code>RLS</code> <code>DQ Monitor</code></p>
+      <ul>
+        <li>Consolidated lecturer rosters and Scopus exports (2020–2025) into a Star/Snowflake schema with custom Power Query M cleansing, deduplication, surrogate keys, and late-arriving data handling.</li>
+        <li>Built an <b>11-page interactive Power BI report</b> featuring quartile performance, drill-down program trends, collaboration matrices, faculty RLS, and a Data Quality Monitor.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>2. Global Commodity Trade Visualization (2010–2016)</h4>
+      <p><b>Business Intelligence &amp; Data Storytelling</b><br/>
+      <code>Tableau</code> <code>UN Comtrade</code> <code>Calculated Fields</code> <code>EDA</code></p>
+      <ul>
+        <li>Analyzed multi-year global import and export flows across countries and commodity categories using UN Comtrade datasets structured into a Tableau Hyper extract.</li>
+        <li>Designed interactive dashboards and a narrative Tableau Story with dynamic filters to highlight trade trends, leading regions, and cross-country comparisons.</li>
+      </ul>
+      <p>🔗 <a href="https://public.tableau.com:9443/views/AnalisisdanVisualisasiPerdaganganKomoditasGlobal20102016/STORYFIX?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link" target="_blank"><b>View Interactive Tableau Story</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>3. Obesity Level Classification &amp; Gemini AI Web App</h4>
+      <p><b>Machine Learning &amp; AI App</b><br/>
+      <code>Python</code> <code>Scikit-Learn</code> <code>KNN</code> <code>SVM</code> <code>Streamlit</code> <code>Gemini AI</code></p>
+      <ul>
+        <li>Developed and validated multi-class classification models on lifestyle and physical attributes using tuned KNN and SVM, achieving up to <b>98.37% test accuracy</b> with SVM.</li>
+        <li>Deployed the KNN model into an interactive Streamlit web app displaying class probabilities alongside automated health risk summaries powered by Gemini AI.</li>
+      </ul>
+      <p>🔗 <a href="https://github.com/Herjuna3008/Obesity-Classification" target="_blank"><b>GitHub Repo</b></a> &nbsp;•&nbsp; <a href="https://obesity-classification-yp42tfpuzzbpf352cidgaa.streamlit.app" target="_blank"><b>Live Streamlit App</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>4. Nike Sales &amp; Customer Sentiment Analytics</h4>
+      <p><b>Visual Analytics &amp; Business Impact</b><br/>
+      <code>SAS Visual Analytics</code> <code>Sentiment Analysis</code> <code>Path &amp; Network</code></p>
+      <ul>
+        <li>Analyzed retail sales transactions alongside customer review data to uncover top-performing products, priority regional markets, and recurring service bottlenecks.</li>
+        <li>Built interactive SAS Viya dashboards combining KPI monitoring, sentiment categorization, revenue-weighted path analysis, network mapping, and a sales uplift simulation.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>5. COVID-19 Chest X-Ray Classification &amp; Detection App</h4>
+      <p><b>Deep Learning &amp; Computer Vision</b><br/>
+      <code>Python</code> <code>TensorFlow/Keras</code> <code>XGBoost</code> <code>OpenCV</code> <code>Streamlit</code></p>
+      <ul>
+        <li>Curated and balanced thousands of chest X-ray images using OpenCV preprocessing and undersampling to resolve class imbalance before stratified evaluation.</li>
+        <li>Benchmarked XGBoost against a CNN model achieving <b>96.33% test accuracy</b>, and deployed the trained CNN into a real-time Streamlit detection interface.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>6. Toyota Fuel Efficiency Prediction (Cloud ML)</h4>
+      <p><b>Cloud Big Data Analytics</b><br/>
+      <code>Google BigQuery</code> <code>BigQuery ML</code> <code>SQL</code> <code>Looker Studio</code></p>
+      <ul>
+        <li>Ingested and validated <b>6,738</b> used Toyota records with zero missing values in Google BigQuery, training an in-database Linear Regression model via BigQuery ML.</li>
+        <li>Interpreted technical feature impacts (engine size and production year) and built a Looker Studio dashboard comparing actual versus predicted MPG across tiers.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 ---
 
 ### 💻 Web, Database & Team Projects

@@ -26,7 +26,7 @@
 
 ### 📌 About Me
 
-- 🎓 Fifth-semester **Information Systems** undergraduate specializing in **Big Data Analytics** at **Universitas Multimedia Nusantara (UMN)**.
+- 🎓 **Information Systems** undergraduate specializing in **Big Data Analytics** at **Universitas Multimedia Nusantara (UMN)**.
 - 🏗️ Experienced in building **Data Warehouses**, **ETL pipelines**, normalized relational databases, and interactive **Business Intelligence** dashboards.
 - 🤖 Hands-on with **Machine Learning** and practical **AI** integration—turning raw datasets into deployed web applications and actionable insights.
 - 🚀 Currently open for **Data Analyst**, **Business Intelligence Analyst**, and **Data Engineer** internship opportunities.
